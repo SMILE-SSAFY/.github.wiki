@@ -9,5 +9,5 @@
 - [1. Team Rules](./1.-Team-Rules)
 - [2. Android Coding Convention](./2.-Android-Coding-Convention)
 - [3. Server Coding Convention](./3.-Server-Coding-Convention)
-- [4. Android 구현 내용]()
-- [5. Server 구현 내용]()
+- [4. Android 구현 내용](./4.-Android-Content)
+- [5. Server 구현 내용](./5.-Server-Content)
