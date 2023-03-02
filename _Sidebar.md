@@ -13,7 +13,7 @@
 
 <details>
     <summary>
-        🔻about Android Contents
+        🔻more about Android Contents
     </summary>
     <ul>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.0-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84">4.4.0 구조 설계</a></li>
@@ -37,7 +37,7 @@
 
 <details>
     <summary>
-        🔻about Server Contents
+        🔻more about Server Contents
     </summary>
     <ul>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/5.5.1-%EB%A9%80%ED%8B%B0-%EB%AA%A8%EB%93%88">5.5.1 멀티 모듈</a></li>
