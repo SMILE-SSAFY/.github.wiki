@@ -1,4 +1,4 @@
-# <a href="https://github.com/SMILE-SSAFY/.github/wiki">Home</a>
+# <a href="https://github.com/SMILE-SSAFY/.github/wiki"> 🏠 Home</a>
 
 ## 📌 Agile & Ground Rules
 ### 🔗 <a href="https://github.com/SMILE-SSAFY/.github/wiki/1.-Team-Rules">Team Rules</a>
