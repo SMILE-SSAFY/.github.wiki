@@ -1,4 +1,6 @@
 [![WrittenBy](https://img.shields.io/badge/Written%20by-jiy00nlee-pink.svg)](https://github.com/jiy00nLee/)
+[![RevisedBy](https://img.shields.io/badge/Revised%20by-Team%20Smile-gray.svg)](https://lab.ssafy.com/s08-webmobile4-sub1/S08P11D102)
+
 
 ## Welcome to the Smile_ wiki :)
 _Project Smile is a connection platform service for photographer recruitment/job hunting.  
@@ -63,3 +65,7 @@ _Project Smile is a connection platform service for photographer recruitment/job
 <br>
 
 
+
+```
+Copyright 2023. SSAFY 8th SMILE Team All rights reserved.
+```
