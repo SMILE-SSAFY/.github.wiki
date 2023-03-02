@@ -1,6 +1,6 @@
 # <a href="https://github.com/SMILE-SSAFY/.github/wiki">Home</a>
 
-## 📌 Agile Process & Ground Rules
+## 📌 Agile & Ground Rules
 ### 🔗 <a href="https://github.com/SMILE-SSAFY/.github/wiki/1.-Team-Rules">Team Rules</a>
 ### 🔗 <a href="https://github.com/SMILE-SSAFY/.github/wiki/2.-Android-Coding-Convention">Android Coding Convetion</a>
 ### 🔗 <a href="https://github.com/SMILE-SSAFY/.github/wiki/3.-Server-Coding-Convention">Server Coding Convetion</a> 
@@ -51,4 +51,7 @@
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/5.5.9-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%B0%B0%EC%B9%98">5.5.9 스프링 배치</a></li>
     </ul>
 </details>
+
+<br>
+
 
