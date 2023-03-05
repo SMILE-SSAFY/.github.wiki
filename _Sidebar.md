@@ -26,7 +26,7 @@
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.7-%EA%B2%80%EC%83%89">4.4.7 검색</a></li>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.8-%EC%98%88%EC%95%BD%20%EB%B0%8F%20%EA%B2%B0%EC%A0%9C">4.4.8 예약 및 결제</a></li>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.9-%EB%82%98%EC%9D%98%20%EA%B4%80%EC%8B%AC%20%EB%82%B4%EC%97%AD">4.4.9 나의 관심 내역</a></li>
-       <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.10-%EC%9E%91%EA%B0%80%EC%B6%94%EC%B2%9C">4.4.10 작가추천</a></li>
+       <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.10-%EC%9E%91%EA%B0%80-%EC%B6%94%EC%B2%9C">4.4.10 작가 추천</a></li>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.11-%EC%9E%91%EA%B0%80%20%EB%A6%AC%EB%B7%B0">4.4.11 작가 리뷰</a></li>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.12-%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%9C%A0%ED%8B%B8">4.4.12 이미지 유틸</a></li>
        <li><a href="https://github.com/SMILE-SSAFY/.github/wiki/4.4.13-%EA%B6%8C%ED%95%9C%20%EC%B2%98%EB%A6%AC">4.4.13 권한 처리</a></li>
